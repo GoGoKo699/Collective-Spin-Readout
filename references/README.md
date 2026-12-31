@@ -1,0 +1,9 @@
+# Collective measurements and classical spreading
+
+[Run et al.](https://arxiv.org/abs/2512.07326) investigate selective coherent interactions in a shared waveguide. [Guan et al.](https://arxiv.org/abs/2611.20393) study collective coupling of trapped atoms in a single cavity. [Ginzel and Burkard](https://arxiv.org/abs/2306.03564) analyze how a transient resonator signal can separate multiple qubit contributions. These physical settings motivate asking what is possible through a small number of common modes. Here the coupling is an **assumed** exact linear controlled displacement. Independent coefficients, perfect timing and ideal readout are part of the definition. The theorem gives no derivation of that interface from the devices.
+
+Random sign spreading over a classical Gaussian channel is standard in [binary CDMA](https://arxiv.org/abs/0803.1454). A growing population of transmitters and the energy needed for reliable communication are studied in [Gaussian many-access theory](https://arxiv.org/abs/1904.11742). Our homodyne construction has a classical decoding problem of this kind. We include its direct error analysis to match the mode and gain budgets and lift the result to a quantum measurement channel. A capacity bound for a fixed classical observation cannot exclude a more powerful receiver that stores quantum signals and adaptively chooses masks. The extra observation in the [converse](../science/converse.md) controls this step while retaining the original quantum receiver.
+
+[Quantum Atom Array Feedback](https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/tree/9bf84e2f183a3689fa23bbaa2282c59eaa4a6e86) gives a mode to each trap and asks which occupied traps to use. Here a mode couples to many sites, and the required measurement resolves the entire register. No sparsity model or prior distribution is needed for the achievability statement.
+
+[Structured bibliography](bibliography.md)
