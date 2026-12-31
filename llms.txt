@@ -1,0 +1,5 @@
+# Collective spin readout
+
+What information is written onto each optical mode? See science/README.md for the controlled displacement, classical mask choice, squared gain and diamond-distance target. README.md compares real and complex masks.
+Why does adaptive processing still cost this many modes? science/converse.md adds an observation only for classical test inputs. The receiver never sees the extra mode. How to attain the rate? science/construction.md gives the sign masks, classical decoding argument and measurement-channel guarantee.
+Use learning/README.md for the study map, references/README.md and references/bibliography.md for comparisons, and verification/README.md with verification/check.py for the finite tests.
